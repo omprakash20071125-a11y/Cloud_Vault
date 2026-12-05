@@ -2,7 +2,7 @@
 (() => {
   "use strict";
 
-  const API_BASE = String(window.CLOUD_VAULT_API_BASE_URL || "http://127.0.0.1:8000/api/v1").replace(/\/+$/, "");
+  const API_BASE = String(window.CLOUD_VAULT_API_BASE_URL ||"https://cloud-vault-8dwl.onrender.com/api/v1").replace(/\/+$/, "");
   const app = document.getElementById("app");
   const toastRegion = document.getElementById("toast-region");
 
