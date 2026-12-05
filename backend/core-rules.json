@@ -1,0 +1,22 @@
+[
+  {
+    "corsRuleName": "cloudVaultBrowserAccess",
+    "allowedOrigins": [
+      "https://cloudvault-frontend-ten.vercel.app"
+    ],
+    "allowedHeaders": [
+      "authorization",
+      "content-type",
+      "range"
+    ],
+    "allowedOperations": [
+      "s3_get",
+      "s3_head",
+      "s3_put"
+    ],
+    "exposeHeaders": [
+      "ETag"
+    ],
+    "maxAgeSeconds": 3600
+  }
+]
