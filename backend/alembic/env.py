@@ -5,8 +5,10 @@ from alembic import context
 from sqlalchemy import engine_from_config, pool
 
 from app.database import Base, DATABASE_URL
-from app.auth.models import User
-
+from app.auth.models import User, RefreshToken 
+from app.files.models import File 
+from app.folders.models import Folder
+from app.activity.models import Activity
 config = context.config
 
 if config.config_file_name is not None:
